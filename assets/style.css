@@ -158,3 +158,5 @@ footer{border-top:1px solid var(--line);background:var(--soft);margin-top:24px}
 .hasplay{position:relative}
 .figplay{position:absolute;top:8px;right:8px;font:inherit;font-size:12px;line-height:1;padding:6px 10px;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--bg) 88%,transparent);color:var(--ink);cursor:pointer;opacity:.85}
 .figplay:hover,.figplay:focus-visible{opacity:1;outline:2px solid var(--blue);outline-offset:1px}
+
+.corr{color:var(--ink);font-weight:600;margin-left:1px}.legend{color:var(--mute);font-size:13px;margin:8px 0 0}
